@@ -505,6 +505,7 @@ const closeMenu = () => {
         .socials {
           display: flex;
           flex-wrap: wrap;
+          justify-content: center;
           gap: 15px;
           a {
             display: flex;
