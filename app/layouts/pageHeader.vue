@@ -522,6 +522,7 @@ const closeMenu = () => {
         .socials {
           display: flex;
           flex-wrap: wrap;
+          justify-content: center;
           gap: 15px;
           justify-content: center;
           a {
