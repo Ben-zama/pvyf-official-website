@@ -20,11 +20,12 @@
         v-for="(item, index) in flagship"
         :key="index"
         :item="item"
+        :index="index"
       />
     </div>
 
     <div class="see-all">
-      <ctaButton name="See All Projects" link="projects" />
+      <ctaButton name="See All Projects" link="/projects" />
     </div>
   </div>
 </template>
@@ -33,23 +34,52 @@
 const flagship = [
   {
     title: "WakeUp School Outreach",
+    slug: "wakeup-school-outreach",
     info: "The WakeUp School Outreach Program is the Princess Vanessa Yemilo Foundation’s flagship school-based initiative designed to inspire purpose discovery, leadership development, and social responsibility among secondary school students.",
     img: "/illustrations/wuso.svg",
+    highlights: [
+      { icon: "bi-mortarboard", text: "Secondary School Students" },
+      { icon: "bi-lightning", text: "Purpose Discovery" },
+      { icon: "bi-people", text: "Leadership Development" },
+    ],
   },
   {
     title: "Work It Out Training Program and Exhibition Day",
+    slug: "work-it-out-training",
     info: "The Work It Out Training Program and Exhibition Day is PVYF’s annual youth empowerment initiative that provides secondary school students and community youths with practical skills, leadership training, entrepreneurship education, and sustainability knowledge during the long vacation period.",
     img: "/illustrations/wio.svg",
+    highlights: [
+      { icon: "bi-tools", text: "Practical Skills Training" },
+      { icon: "bi-briefcase", text: "Entrepreneurship Education" },
+      { icon: "bi-recycle", text: "Sustainability Knowledge" },
+    ],
   },
   {
     title: "Work It Out Club Series (WIOCS)",
+    slug: "work-it-out-club-series",
     info: "The Work It Out Club Series (WIOCS) is a weekend vocational and entrepreneurship program designed to equip young people with practical, income-generating skills that promote self-reliance and sustainable livelihoods.",
     img: "/illustrations/wiocs.svg",
+    highlights: [
+      { icon: "bi-calendar3", text: "3-Month Weekend Program" },
+      { icon: "bi-cash-stack", text: "Income-Generating Skills" },
+      { icon: "bi-hand-thumbs-up", text: "Self-Reliance" },
+    ],
+  },
+  {
+    title: "Shine Princess Summit",
+    slug: "shine-princess-summit",
+    info: "An annual girls' leadership and empowerment initiative designed to celebrate progress, strengthen leadership capacity, and inspire young women to become confident changemakers in their communities.",
+    img: "/illustrations/sps.svg",
+    highlights: [
+      { icon: "bi-star", text: "Girls' Leadership" },
+      { icon: "bi-graph-up-arrow", text: "Women Empowerment" },
+      { icon: "bi-mic", text: "Mentorship & Career Growth" },
+    ],
   },
 ];
 </script>
 
-<style lang="scss">
+<style lang="scss" scoped>
 .projectSection {
   margin-top: 50px;
   padding: 15px;
@@ -87,31 +117,28 @@ const flagship = [
   }
 
   .container {
-    margin-top: 25px;
+    margin-top: 30px;
     display: flex;
     flex-direction: column;
-    gap: 25px;
-    color: white;
-    > :nth-child(1) {
-      background: $brand-color-1;
-      color: $background-color;
+    gap: 30px;
+
+    @include respond-to("md") {
+      gap: 40px;
     }
-    > :nth-child(2) {
-      background: $brand-color-2;
-    }
-    > :nth-child(3) {
-      background: $brand-color-3;
+
+    @include respond-to("xl") {
+      gap: 50px;
     }
   }
 
   .see-all {
-    margin-top: 25px;
+    margin-top: 30px;
     display: flex;
     justify-content: center;
-    .button {
+    :deep(.button) {
       background: $text-color;
       color: $background-color;
-      &__icon-wrapper {
+      .button__icon-wrapper {
         background: $background-color;
         color: $text-color;
       }

@@ -96,7 +96,7 @@ const copyToClipboard = async () => {
   }
 
   @include respond-to("xl") {
-    margin: 30px 100px;
+    margin: 100px;
     padding: 50px;
   }
 
@@ -260,7 +260,6 @@ const copyToClipboard = async () => {
         margin-bottom: 16px;
         padding-bottom: 8px;
         border-bottom: 1px solid rgba(white, 0.2);
-        font-weight: 600;
       }
 
       ul {

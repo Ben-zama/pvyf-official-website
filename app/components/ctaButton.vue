@@ -67,6 +67,7 @@ const props = defineProps({
   overflow: hidden;
   text-overflow: ellipsis;
   transition: background-color 0.3s;
+  border: 1px solid rgba($secondary-color, 0.1);
 
   &__icon-wrapper {
     flex-shrink: 0;

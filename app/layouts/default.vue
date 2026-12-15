@@ -36,8 +36,11 @@
     </main>
 
     <footer>
-      <div class="logo">
-        <img src="/images/full.png" alt="" />
+      <div class="top">
+        <div class="logo">
+          <!-- <img src="/images/icon.png" alt="" /> -->
+        </div>
+        <div class="newsletter"></div>
       </div>
 
       <div class="middle">
@@ -52,7 +55,10 @@
           </div>
 
           <div class="socials">
-            <a href="https://web.facebook.com/profile.php?id=61587310866451" target="_blank">
+            <a
+              href="https://web.facebook.com/profile.php?id=61587310866451"
+              target="_blank"
+            >
               <i class="bi-facebook"></i>
             </a>
             <a href="https://www.instagram.com/pvyfoundation/" target="_blank">
@@ -64,7 +70,10 @@
             <a href="" target="_blank">
               <i class="bi-tiktok"></i>
             </a>
-            <a href="https://www.linkedin.com/m/company/pvyfoundation" target="_blank">
+            <a
+              href="https://www.linkedin.com/m/company/pvyfoundation"
+              target="_blank"
+            >
               <i class="bi-linkedin"></i>
             </a>
           </div>
@@ -378,8 +387,9 @@ const closeMenu = () => {
       padding: 25px;
     }
 
-    .logo {
-      width: 75%;
+    .top {
+      .logo {
+      width: 25%;
       height: auto;
       img {
         width: 100%;
@@ -392,6 +402,7 @@ const closeMenu = () => {
       @include respond-to("xl") {
         width: 30%;
       }
+    }
     }
 
     .middle {
@@ -415,6 +426,23 @@ const closeMenu = () => {
           display: flex;
           align-items: center;
           gap: 15px;
+          .button {
+            background: $text-color;
+            color: $background-color;
+            &__icon-wrapper {
+              background: $background-color;
+              color: $text-color;
+            }
+            &:hover {
+              background: $brand-color-1;
+              color: $primary-color;
+
+              .button__icon-wrapper {
+                background: $primary-color;
+                color: $brand-color-1;
+              }
+            }
+          }
         }
         .socials {
           display: flex;
@@ -430,9 +458,11 @@ const closeMenu = () => {
             border: 1px solid;
             border-radius: 32px;
             transition: 0.3s;
+            background: $text-color;
+            color: $background-color;
             i {
-              font-size: 18px;
-              height: 18px;
+              font-size: 16px;
+              height: 16px;
             }
             &:hover {
               background: $brand-color-1;

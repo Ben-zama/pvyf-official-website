@@ -151,7 +151,7 @@ const testimonials = [
     }
 
     @include respond-to("xl") {
-      padding: 100px 15px;
+      padding: 100px 15px 50px 15px;
     }
 
     .heading {

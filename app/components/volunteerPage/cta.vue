@@ -1,11 +1,7 @@
 <template>
   <div class="volunteerCta">
     <div class="cta-inner">
-      <div class="decorative-circles">
-        <div class="circle circle-1"></div>
-        <div class="circle circle-2"></div>
-        <div class="circle circle-3"></div>
-      </div>
+      <decorativeCircles />
 
       <div class="content">
         <h2>Ready to Make a Difference?</h2>
@@ -15,20 +11,12 @@
         </p>
 
         <div class="cta-actions">
-          <a
-            href="https://docs.google.com/forms/d/e/1FAIpQLSeY2ha51boYnvgzujvUZYU8w0NhJhICQ3lt9MPkmTB1ME7VCQ/viewform"
+          <ctaButton
+            name="Register as a Volunteer"
+            link="https://docs.google.com/forms/d/e/1FAIpQLSeY2ha51boYnvgzujvUZYU8w0NhJhICQ3lt9MPkmTB1ME7VCQ/viewform"
             target="_blank"
             rel="noopener"
-            class="register-btn"
-          >
-            <span class="btn-icon">
-              <i class="bi-pencil-square"></i>
-            </span>
-            Register as a Volunteer
-            <span class="btn-arrow">
-              <i class="bi-arrow-right"></i>
-            </span>
-          </a>
+          />
 
           <div class="secondary-links">
             <a href="/PVYF Volunteer Handbook-1.pdf" target="_blank" class="link-item">
@@ -89,46 +77,6 @@
       padding: 70px 80px;
     }
 
-    .decorative-circles {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      pointer-events: none;
-
-      .circle {
-        position: absolute;
-        border-radius: 50%;
-        border: 1px solid rgba(white, 0.08);
-
-        &.circle-1 {
-          width: 300px;
-          height: 300px;
-          top: -120px;
-          right: -80px;
-          background: rgba(white, 0.03);
-        }
-
-        &.circle-2 {
-          width: 200px;
-          height: 200px;
-          bottom: -60px;
-          left: -40px;
-          background: rgba(white, 0.02);
-        }
-
-        &.circle-3 {
-          width: 120px;
-          height: 120px;
-          top: 50%;
-          right: 15%;
-          transform: translateY(-50%);
-          background: rgba(white, 0.03);
-        }
-      }
-    }
-
     .content {
       position: relative;
       z-index: 1;
@@ -163,49 +111,18 @@
       .cta-actions {
         display: flex;
         flex-direction: column;
+        align-items: flex-start;
         gap: 24px;
         margin-bottom: 36px;
 
-        .register-btn {
-          display: inline-flex;
-          align-items: center;
-          gap: 12px;
-          padding: 14px 28px;
-          background: white;
-          color: $brand-color-1;
-          border-radius: 14px;
-          font-family: $alternate-font;
-          font-size: 15px;
-          font-weight: 700;
-          letter-spacing: 0.3px;
-          width: fit-content;
-          transition: transform 0.3s ease, box-shadow 0.3s ease;
-
-          .btn-icon {
-            display: flex;
-            align-items: center;
-
-            i {
-              font-size: 18px;
-            }
-          }
-
-          .btn-arrow {
-            display: flex;
-            align-items: center;
-            transition: transform 0.3s ease;
-
-            i {
-              font-size: 16px;
-            }
-          }
-
+        :deep(.button) {
           &:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+            background: $text-color;
+            color: $background-color;
 
-            .btn-arrow {
-              transform: translateX(4px);
+            .button__icon-wrapper {
+              background: $background-color;
+              color: $text-color;
             }
           }
         }

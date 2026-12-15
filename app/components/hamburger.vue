@@ -28,9 +28,9 @@ defineProps({
 
   .bars {
     width: 100%;
-    height: 1.5px;
+    height: 0.1rem;
     background-color: $text-color;
-    border-radius: 4px;
+    border-radius: 8px;
     transition-duration: .5s;
   }
 

@@ -87,7 +87,7 @@ defineEmits(["close-menu"]);
   text-align: center;
   a {
     transition: 0.3s;
-    &:hover {
+    &:hover, &.router-link-exact-active {
       transform: scale(1.1);
       color: $brand-color-1;
     }

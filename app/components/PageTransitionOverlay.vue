@@ -25,10 +25,10 @@ const startTransition = (x, y) => {
     const tl = gsap.timeline({ onComplete: resolve })
     const scale = getScale()
     
-    tl.to(ripple1.value, { scale: scale, duration: 0.6, ease: 'power2.inOut' })
-      .to(ripple2.value, { scale: scale, duration: 0.6, ease: 'power2.inOut' }, "-=0.45")
-      .to(ripple3.value, { scale: scale, duration: 0.6, ease: 'power2.inOut' }, "-=0.45")
-      .to(ripple4.value, { scale: scale, duration: 0.6, ease: 'power2.inOut' }, "-=0.45")
+    tl.to(ripple1.value, { scale: scale, duration: 0.4, ease: 'power2.inOut' })
+      .to(ripple2.value, { scale: scale, duration: 0.4, ease: 'power2.inOut' }, "-=0.2")
+      .to(ripple3.value, { scale: scale, duration: 0.4, ease: 'power2.inOut' }, "-=0.2")
+      .to(ripple4.value, { scale: scale, duration: 0.4, ease: 'power2.inOut' }, "-=0.2")
   })
 }
 
@@ -72,6 +72,7 @@ defineExpose({
     border-radius: 50%;
     transform: translate(-50%, -50%) scale(0);
     will-change: transform;
+    opacity: 0.8;
     &.ripple-1 { background: $brand-color-1; }
     &.ripple-2 { background: $brand-color-2; }
     &.ripple-3 { background: $brand-color-3; }

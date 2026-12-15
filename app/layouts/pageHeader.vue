@@ -501,11 +501,29 @@ const closeMenu = () => {
           display: flex;
           align-items: center;
           gap: 15px;
+          .button {
+            background: $text-color;
+            color: $background-color;
+            &__icon-wrapper {
+              background: $background-color;
+              color: $text-color;
+            }
+            &:hover {
+              background: $brand-color-1;
+              color: $primary-color;
+
+              .button__icon-wrapper {
+                background: $primary-color;
+                color: $brand-color-1;
+              }
+            }
+          }
         }
         .socials {
           display: flex;
           flex-wrap: wrap;
           gap: 15px;
+          justify-content: center;
           a {
             display: flex;
             align-items: center;
@@ -515,9 +533,11 @@ const closeMenu = () => {
             border: 1px solid;
             border-radius: 32px;
             transition: 0.3s;
+            background: $text-color;
+            color: $background-color;
             i {
-              font-size: 18px;
-              height: 18px;
+              font-size: 16px;
+              height: 16px;
             }
             &:hover {
               background: $brand-color-1;
