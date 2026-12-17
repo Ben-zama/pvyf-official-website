@@ -21,8 +21,4 @@ definePageMeta({
   layout: 'page-header',
   title: 'Who We Are'
 });
-</script>
-
-<style lang="scss" scoped>
-
-</style>
+</script>J
